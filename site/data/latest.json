@@ -25,7 +25,7 @@
   "stats": "nflverse (nflreadpy), CollegeFootballData.com"
  },
  "notes": [
-  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-01 04:36 UTC."
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-01 07:15 UTC."
  ],
  "season_record": {
   "weeks": 7,
@@ -2691,5 +2691,5 @@
    "final_margin_home": 22.0
   }
  ],
- "results_updated_at": "2026-12-01T04:36:59.347142+00:00"
+ "results_updated_at": "2026-12-01T07:15:14.631790+00:00"
 }
