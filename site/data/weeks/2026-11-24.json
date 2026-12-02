@@ -1,0 +1,108 @@
+{
+ "generated_at": "2026-11-28T00:14:48.382866+00:00",
+ "kind": "refresh",
+ "status": "final",
+ "week_start": "2026-11-24",
+ "submit_lock": "2026-11-28T06:00:00+00:00",
+ "season": 2026,
+ "sources": {
+  "odds": {
+   "NFL": {
+    "events": 22,
+    "fetched_at": "2026-11-28 00:14:57.711233+00:00"
+   },
+   "CFB": {
+    "events": 63,
+    "fetched_at": "2026-11-28 00:14:57.853057+00:00"
+   }
+  },
+  "pickem": {
+   "file": "2026-week08-pool.csv",
+   "added_at": "2026-11-27T22:38:56Z",
+   "matched": 1,
+   "unparsed": []
+  },
+  "stats": "nflverse (nflreadpy), CollegeFootballData.com"
+ },
+ "notes": [],
+ "season_record": {
+  "weeks": 6,
+  "top6_graded": {
+   "n": 35.0,
+   "wins": 18.0,
+   "hit_rate": 0.5142857142857142,
+   "ci_lo": 0.35568539626711626,
+   "ci_hi": 0.6700601960874726,
+   "p_vs_50": 1.0
+  },
+  "top10_graded": {
+   "n": 59.0,
+   "wins": 29.0,
+   "hit_rate": 0.4915254237288136,
+   "ci_lo": 0.3684362544481631,
+   "ci_hi": 0.6156507197854656,
+   "p_vs_50": 1.0
+  },
+  "all_graded": {
+   "n": 413.0,
+   "wins": 198.0,
+   "hit_rate": 0.4794188861985472,
+   "ci_lo": 0.43164894326683373,
+   "ci_hi": 0.5275681790165467,
+   "p_vs_50": 0.4311369438444867
+  }
+ },
+ "games": [
+  {
+   "rank": 1,
+   "league": "CFB",
+   "game_id": "401860927",
+   "kickoff_utc": "2026-11-29T03:00:00+00:00",
+   "away": "Oregon State",
+   "home": "Fresno State",
+   "neutral_site": false,
+   "pick_team": "Fresno State",
+   "pick_side": "home",
+   "pick_line": 5.5,
+   "grade_line_kind": "pickem",
+   "pickem_home_spread": 5.5,
+   "live_home_spread": -3.0,
+   "live_fetched_at": "2026-11-28 00:14:57.853057+00:00",
+   "market_line_source": "draftkings_live",
+   "model_fair_home_spread": -2.9104641391,
+   "model_weight": 0.2685736331,
+   "ratings_fair_home_spread": 3.4582556818,
+   "sigma": 15.6288409905,
+   "p_cover": 0.7046554492,
+   "edge": 0.2046554492,
+   "key_reason": "Line moved 8.5 pts toward Fresno State since the pickem line (+5.5 -> -3.0)",
+   "confidence": "High",
+   "confidence_basis": "backtest 61.6% (n=906) at this edge",
+   "flags": "",
+   "locked": false,
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -28.0
+  }
+ ],
+ "week_record": {
+  "top6": {
+   "wins": 0,
+   "losses": 1,
+   "pushes": 0,
+   "pending": 0
+  },
+  "top10": {
+   "wins": 0,
+   "losses": 1,
+   "pushes": 0,
+   "pending": 0
+  },
+  "all": {
+   "wins": 0,
+   "losses": 1,
+   "pushes": 0,
+   "pending": 0
+  }
+ }
+}
