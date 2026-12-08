@@ -25,7 +25,7 @@
   "stats": "nflverse (nflreadpy), CollegeFootballData.com"
  },
  "notes": [
-  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-06 22:56 UTC."
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-08 03:28 UTC."
  ],
  "season_record": {
   "weeks": 8,
@@ -640,7 +640,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 3.0
   },
   {
    "rank": 20,
@@ -698,7 +700,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 31.0
   },
   {
    "rank": 22,
@@ -727,7 +731,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 1.0
   },
   {
    "rank": 23,
@@ -756,7 +762,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 13.0
   },
   {
    "rank": 24,
@@ -785,8 +793,10 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 2.0
   }
  ],
- "results_updated_at": "2026-12-06T22:56:12.945854+00:00"
+ "results_updated_at": "2026-12-08T03:28:08.952911+00:00"
 }
