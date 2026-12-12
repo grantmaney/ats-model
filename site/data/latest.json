@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-11T08:13:11.054905+00:00",
  "kind": "refresh",
- "status": "open",
+ "status": "locked",
  "week_start": "2026-12-08",
  "submit_lock": "2026-12-12T06:00:00+00:00",
  "season": 2026,
@@ -25,7 +25,8 @@
   "stats": "nflverse (nflreadpy), CollegeFootballData.com"
  },
  "notes": [
-  "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market."
+  "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-12 07:01 UTC."
  ],
  "season_record": {
   "weeks": 9,
@@ -521,5 +522,6 @@
    "locked": false,
    "unranked": false
   }
- ]
+ ],
+ "results_updated_at": "2026-12-12T07:01:10.495538+00:00"
 }
