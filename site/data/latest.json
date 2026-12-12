@@ -26,7 +26,7 @@
  },
  "notes": [
   "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
-  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-12 07:01 UTC."
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-12 08:25 UTC."
  ],
  "season_record": {
   "weeks": 9,
@@ -523,5 +523,5 @@
    "unranked": false
   }
  ],
- "results_updated_at": "2026-12-12T07:01:10.495538+00:00"
+ "results_updated_at": "2026-12-12T08:25:50.426319+00:00"
 }
