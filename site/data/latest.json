@@ -26,33 +26,33 @@
  },
  "notes": [
   "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
-  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-12 18:59 UTC."
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-13 05:35 UTC."
  ],
  "season_record": {
   "weeks": 9,
   "top6_graded": {
-   "n": 38.0,
-   "wins": 19.0,
-   "hit_rate": 0.5,
-   "ci_lo": 0.3484967553286069,
-   "ci_hi": 0.6515032446713931,
+   "n": 39.0,
+   "wins": 20.0,
+   "hit_rate": 0.5128205128205128,
+   "ci_lo": 0.3619910864569657,
+   "ci_hi": 0.661350712168669,
    "p_vs_50": 1.0
   },
   "top10_graded": {
-   "n": 62.0,
-   "wins": 30.0,
-   "hit_rate": 0.4838709677419355,
-   "ci_lo": 0.36409654206505293,
-   "ci_hi": 0.605527525393818,
-   "p_vs_50": 0.8990763136528589
+   "n": 63.0,
+   "wins": 31.0,
+   "hit_rate": 0.49206349206349204,
+   "ci_lo": 0.3726660281435346,
+   "ci_hi": 0.6123732288461243,
+   "p_vs_50": 1.0
   },
   "all_graded": {
-   "n": 416.0,
-   "wins": 199.0,
-   "hit_rate": 0.47836538461538464,
-   "ci_lo": 0.4307796039026442,
-   "ci_hi": 0.5263470838767469,
-   "p_vs_50": 0.40459547691392894
+   "n": 417.0,
+   "wins": 200.0,
+   "hit_rate": 0.47961630695443647,
+   "ci_lo": 0.4320704629550576,
+   "ci_hi": 0.5275342909475985,
+   "p_vs_50": 0.4333556378053456
   }
  },
  "games": [
@@ -83,7 +83,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 3.0
   },
   {
    "rank": 2,
@@ -523,5 +525,5 @@
    "unranked": false
   }
  ],
- "results_updated_at": "2026-12-12T18:59:27.274308+00:00"
+ "results_updated_at": "2026-12-13T05:35:03.206119+00:00"
 }
