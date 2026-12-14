@@ -26,33 +26,33 @@
  },
  "notes": [
   "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
-  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-13 06:37 UTC."
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-14 04:57 UTC."
  ],
  "season_record": {
   "weeks": 9,
   "top6_graded": {
-   "n": 39.0,
-   "wins": 20.0,
-   "hit_rate": 0.5128205128205128,
-   "ci_lo": 0.3619910864569657,
-   "ci_hi": 0.661350712168669,
+   "n": 43.0,
+   "wins": 22.0,
+   "hit_rate": 0.5116279069767442,
+   "ci_lo": 0.36752063766074083,
+   "ci_hi": 0.6538279072224399,
    "p_vs_50": 1.0
   },
   "top10_graded": {
-   "n": 63.0,
-   "wins": 31.0,
-   "hit_rate": 0.49206349206349204,
-   "ci_lo": 0.3726660281435346,
-   "ci_hi": 0.6123732288461243,
+   "n": 71.0,
+   "wins": 36.0,
+   "hit_rate": 0.5070422535211268,
+   "ci_lo": 0.3934110961033843,
+   "ci_hi": 0.6199504568297438,
    "p_vs_50": 1.0
   },
   "all_graded": {
-   "n": 417.0,
-   "wins": 200.0,
-   "hit_rate": 0.47961630695443647,
-   "ci_lo": 0.4320704629550576,
-   "ci_hi": 0.5275342909475985,
-   "p_vs_50": 0.4333556378053456
+   "n": 430.0,
+   "wins": 208.0,
+   "hit_rate": 0.48372093023255813,
+   "ci_lo": 0.43683970962360974,
+   "ci_hi": 0.5308904481113792,
+   "p_vs_50": 0.530763129882143
   }
  },
  "games": [
@@ -145,7 +145,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 17.0
   },
   {
    "rank": 4,
@@ -174,7 +176,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -1.0
   },
   {
    "rank": 5,
@@ -203,7 +207,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": -6.0
   },
   {
    "rank": 6,
@@ -232,7 +238,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": 7.0
   },
   {
    "rank": 7,
@@ -261,7 +269,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 3.0
   },
   {
    "rank": 8,
@@ -290,7 +300,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 14.0
   },
   {
    "rank": 9,
@@ -319,7 +331,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 10.0
   },
   {
    "rank": 10,
@@ -348,7 +362,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -27.0
   },
   {
    "rank": 11,
@@ -377,7 +393,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -23.0
   },
   {
    "rank": 12,
@@ -406,7 +424,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": -2.0
   },
   {
    "rank": 13,
@@ -435,7 +455,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 28.0
   },
   {
    "rank": 14,
@@ -464,7 +486,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 15.0
   },
   {
    "rank": 15,
@@ -493,7 +517,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -3.0
   },
   {
    "rank": 16,
@@ -525,5 +551,5 @@
    "unranked": false
   }
  ],
- "results_updated_at": "2026-12-13T06:37:04.984997+00:00"
+ "results_updated_at": "2026-12-14T04:57:41.400867+00:00"
 }
