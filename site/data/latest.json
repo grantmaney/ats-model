@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-25T21:34:23.611401+00:00",
  "kind": "refresh",
- "status": "open",
+ "status": "locked",
  "week_start": "2026-12-22",
  "submit_lock": "2026-12-26T06:00:00+00:00",
  "season": 2026,
@@ -25,7 +25,8 @@
   "stats": "nflverse (nflreadpy), CollegeFootballData.com"
  },
  "notes": [
-  "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market."
+  "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-26 09:07 UTC."
  ],
  "season_record": {
   "weeks": 11,
@@ -46,12 +47,12 @@
    "p_vs_50": 0.830373009685754
   },
   "all_graded": {
-   "n": 466.0,
-   "wins": 226.0,
-   "hit_rate": 0.48497854077253216,
-   "ci_lo": 0.4399099545417595,
-   "ci_hi": 0.5302927690995697,
-   "p_vs_50": 0.547078024054947
+   "n": 469.0,
+   "wins": 227.0,
+   "hit_rate": 0.4840085287846482,
+   "ci_lo": 0.43909332528152023,
+   "ci_hi": 0.5291835775967376,
+   "p_vs_50": 0.5180250565302703
   }
  },
  "games": [
@@ -852,7 +853,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 7.0
   },
   {
    "rank": 28,
@@ -881,7 +884,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": true,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -4.0
   },
   {
    "rank": 29,
@@ -910,7 +915,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": true,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": 2.0
   },
   {
    "rank": 30,
@@ -1001,5 +1008,6 @@
    "locked": true,
    "unranked": true
   }
- ]
+ ],
+ "results_updated_at": "2026-12-26T09:07:01.881775+00:00"
 }
