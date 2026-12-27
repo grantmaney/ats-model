@@ -26,33 +26,33 @@
  },
  "notes": [
   "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
-  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-26 20:25 UTC."
+  "Picks locked at the Friday 10pm PT deadline; results updated 2026-12-27 18:48 UTC."
  ],
  "season_record": {
   "weeks": 11,
   "top6_graded": {
-   "n": 53.0,
-   "wins": 26.0,
-   "hit_rate": 0.49056603773584906,
-   "ci_lo": 0.36124029356039444,
-   "ci_hi": 0.6211669574670219,
+   "n": 54.0,
+   "wins": 27.0,
+   "hit_rate": 0.5,
+   "ci_lo": 0.37114361988923295,
+   "ci_hi": 0.628856380110767,
    "p_vs_50": 1.0
   },
   "top10_graded": {
-   "n": 87.0,
-   "wins": 42.0,
-   "hit_rate": 0.4827586206896552,
-   "ci_lo": 0.3807248617685969,
-   "ci_hi": 0.5862506208296843,
-   "p_vs_50": 0.830373009685754
+   "n": 89.0,
+   "wins": 43.0,
+   "hit_rate": 0.48314606741573035,
+   "ci_lo": 0.3821909362267175,
+   "ci_hi": 0.5854959627496036,
+   "p_vs_50": 0.8322577540225791
   },
   "all_graded": {
-   "n": 469.0,
-   "wins": 227.0,
-   "hit_rate": 0.4840085287846482,
-   "ci_lo": 0.43909332528152023,
-   "ci_hi": 0.5291835775967376,
-   "p_vs_50": 0.5180250565302703
+   "n": 476.0,
+   "wins": 230.0,
+   "hit_rate": 0.4831932773109244,
+   "ci_lo": 0.4386148522400113,
+   "ci_hi": 0.5280408107954572,
+   "p_vs_50": 0.4917928769000019
   }
  },
  "games": [
@@ -176,7 +176,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 6.0
   },
   {
    "rank": 5,
@@ -265,7 +267,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -17.0
   },
   {
    "rank": 8,
@@ -385,7 +389,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": -21.0
   },
   {
    "rank": 12,
@@ -414,7 +420,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -14.0
   },
   {
    "rank": 13,
@@ -474,7 +482,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "hit",
+   "final_margin_home": 21.0
   },
   {
    "rank": 15,
@@ -795,7 +805,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -7.0
   },
   {
    "rank": 26,
@@ -824,7 +836,9 @@
    "confidence_basis": "backtest 48.9% (n=3069) at this edge",
    "flags": "no pickem match",
    "locked": false,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": -18.0
   },
   {
    "rank": 27,
@@ -1009,5 +1023,5 @@
    "unranked": true
   }
  ],
- "results_updated_at": "2026-12-26T20:25:21.277722+00:00"
+ "results_updated_at": "2026-12-27T18:48:35.363258+00:00"
 }
