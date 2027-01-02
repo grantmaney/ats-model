@@ -1,7 +1,7 @@
 {
  "generated_at": "2027-01-01T22:26:47.712939+00:00",
  "kind": "refresh",
- "status": "open",
+ "status": "locked",
  "week_start": "2026-12-29",
  "submit_lock": "2027-01-02T06:00:00+00:00",
  "season": 2026,
@@ -25,33 +25,34 @@
   "stats": "nflverse (nflreadpy), CollegeFootballData.com"
  },
  "notes": [
-  "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market."
+  "No pool sheet for this week yet (it arrives Thursday); picks use the live DraftKings line. Against the live line every game is close to a coin flip (NFL model weight is 0, so NFL games show no edge at all); the ordering only becomes meaningful once pool lines differ from the market.",
+  "Picks locked at the Friday 10pm PT deadline; results updated 2027-01-02 09:37 UTC."
  ],
  "season_record": {
   "weeks": 12,
   "top6_graded": {
-   "n": 58.0,
+   "n": 59.0,
    "wins": 29.0,
-   "hit_rate": 0.5,
-   "ci_lo": 0.3753805824767928,
-   "ci_hi": 0.6246194175232072,
+   "hit_rate": 0.4915254237288136,
+   "ci_lo": 0.3684362544481631,
+   "ci_hi": 0.6156507197854656,
    "p_vs_50": 1.0
   },
   "top10_graded": {
-   "n": 97.0,
+   "n": 98.0,
    "wins": 49.0,
-   "hit_rate": 0.5051546391752577,
-   "ci_lo": 0.40737305891143216,
-   "ci_hi": 0.6025434834679033,
+   "hit_rate": 0.5,
+   "ci_lo": 0.402890108516874,
+   "ci_hi": 0.597109891483126,
    "p_vs_50": 1.0
   },
   "all_graded": {
-   "n": 498.0,
+   "n": 499.0,
    "wins": 243.0,
-   "hit_rate": 0.4879518072289157,
-   "ci_lo": 0.4443101982195856,
-   "ci_hi": 0.5317778741921076,
-   "p_vs_50": 0.6221121466246888
+   "hit_rate": 0.48697394789579157,
+   "ci_lo": 0.44338526203537804,
+   "ci_hi": 0.5307616661424019,
+   "p_vs_50": 0.5911780326904607
   }
  },
  "games": [
@@ -202,7 +203,9 @@
    "confidence_basis": "backtest 50.4% (n=6970) at this edge",
    "flags": "no pickem match",
    "locked": true,
-   "unranked": false
+   "unranked": false,
+   "result": "miss",
+   "final_margin_home": 16.0
   },
   {
    "rank": 6,
@@ -1034,5 +1037,6 @@
    "locked": true,
    "unranked": true
   }
- ]
+ ],
+ "results_updated_at": "2027-01-02T09:37:52.215142+00:00"
 }
